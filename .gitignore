@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data (large — not in repo)
+synapse_data/npy/
+*.nii.gz
+
+# Training outputs
+logs/**/predictions_AB/
+logs/**/events.out.tfevents.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

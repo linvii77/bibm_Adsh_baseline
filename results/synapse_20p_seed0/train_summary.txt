@@ -1,0 +1,5 @@
+[13:53:59.968] Namespace(task='synapse', exp='Task_synapse_20p/adsh/seed0', seed=0, split_labeled='labeled_20p', split_unlabeled='unlabeled_20p', split_eval='val', max_epoch=300, sup_loss='w_ce+dice', cps_loss='wce', batch_size=2, num_workers=2, base_lr=0.03, gpu='0', cps_w=0.1, cps_rampup=True, consistency_rampup=None, mixed_precision=True, out='logs')
+[13:54:05.127]     best eval dice 0.07 at epoch 0
+[13:54:35.837]     best eval dice 0.07 at epoch 0
+[14:30:05.366]     best eval dice 0.33 at epoch 240
+[14:30:05.366] evaluation epoch 300, dice: 0.32, [np.float32(0.43071896), np.float32(0.6200041), np.float32(0.4909396), np.float32(0.0022255194), np.float32(0.125), np.float32(0.72804284), np.float32(0.3512399), np.float32(0.7026687), np.float32(0.42047086), np.float32(9.532082e-12), np.float32(0.28822967), np.float32(7.4180544e-11), np.float32(6.460437e-11)]
